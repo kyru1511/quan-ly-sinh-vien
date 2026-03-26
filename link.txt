@@ -1,0 +1,1 @@
+& "D:\Program Files\Netease\MuMuPlayer\nx_main\adb.exe" connect 127.0.0.1:16384
